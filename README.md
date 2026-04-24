@@ -1,4 +1,4 @@
-# 💪 FitApp - Gerador de Treino
+# UEG FitApp - Gerador de Treino (Mas é sempre o mesmo treino)
 
 Aplicativo desenvolvido em React Native com Expo que consome uma API externa para gerar treinos personalizados por grupo muscular.
 
@@ -13,12 +13,6 @@ Aplicativo desenvolvido em React Native com Expo que consome uma API externa par
 - Expo
 - Axios
 - API ExerciseDB
-
-## 🔑 Configuração
-
-Crie um arquivo `.env`:
-
-EXPO_PUBLIC_API_KEY=sua_chave_aqui
 
 ## ▶️ Rodar o projeto
 
