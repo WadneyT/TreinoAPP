@@ -19,9 +19,9 @@ export default function App() {
   const embaralhar = (arr) => arr.sort(() => 0.5 - Math.random());
 
   const imagensMusculo = {
-    back: 'https://images.unsplash.com/photo-1599058917765-a780eda07a3e',
-    chest: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b',
-    legs: 'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61'
+    back: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQtfnbdTXF8vCVJ209Y_OlsI_6XPjMWgrSGw&s',
+    chest: 'https://www.esportelandia.com.br/app/uploads/2023/11/bench.jpg',
+    legs: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBd9A5npXB84v2HZRCA8I2-U2roIV4A1A6cg&s',
   };
 
   const traduzirExercicio = (nome) => {
@@ -82,8 +82,8 @@ export default function App() {
   return (
     <View style={styles.container}>
 
-      <Text style={styles.titulo}>💪 FitApp</Text>
-      <Text style={styles.subtitulo}>Monte seu treino em segundos</Text>
+      <Text style={styles.titulo}>UEG - FitApp</Text>
+      <Text style={styles.subtitulo}>Monte seu treino em segundos(mas sempre vai ser o mesmo)</Text>
 
       {/* Banner */}
       <Image
